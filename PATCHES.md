@@ -103,3 +103,9 @@ build run under Wine 10 (centred at 100x30, a character rolled, saved to
 - **How to play it, at the top of README.md.** A short note on installing and
   starting it with av, or from a release archive; the original text follows
   unchanged.
+- Windows ARM64 (aarch64-pc-windows-gnu) since v5.7.15-av.2: cross-built on Linux
+  with llvm-mingw 20261202 (pinned), beside the x64 MinGW-w64 (posix
+  threads) build; no code change.
+- macOS archives in v5.7.15-av.2 are carried over unchanged from v5.7.15-av.1 (Mac
+  runners oversubscribed; no Mac-side change). The workflow's macos-carry
+  job downloads them; the real macos job is kept, switched off.
